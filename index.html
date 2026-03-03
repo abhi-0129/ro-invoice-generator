@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pure Flow RO Invoice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-box">
+    <h2>Customer Invoice</h2>
+
+    <form id="invoiceForm">
+        <label>Name</label>
+        <input type="text" id="name" required>
+
+        <label>Party Address</label>
+        <input type="text" id="partyAddress" required>
+
+        <label>Mobile No</label>
+        <input type="text" id="mobile" required>
+
+        <label>Particular</label>
+        <input type="text" id="particular" required>
+
+        <label>Quantity</label>
+        <input type="number" id="qty" required>
+
+        <label>Rate</label>
+        <input type="number" id="rate" required>
+
+        <button type="button" onclick="addItem()">Add Item</button>
+
+        <button type="submit">Generate Invoice</button>
+    </form>
+</div>
+
+<!-- ================= INVOICE ================= -->
+
+<div id="invoice">
+
+    <div class="invoice-header">
+
+    <div class="header-top">
+        <h1>Pure Flow RO Enterprises</h1>
+        <div class="company-mobile">
+            M:8890179522 <br>
+            M:8949942567
+        </div>
+    </div>
+
+    <p class="sub">
+        Domestic & Commercial RO System Repair All Type RO
+    </p>
+
+    <p class="address">
+        Plot No. 15, Jamna Dairy, Ajmer Road, Sodala, Jaipur - 302006
+    </p>
+
+</div>
+<hr>
+    <div class="top-details">
+        <div class="left">
+            <p><strong>Name:</strong> <span id="showName"></span></p>
+            <p><strong>Party Add:</strong> <span id="showAddress"></span></p>
+        </div>
+
+        <div class="right">
+            <p><strong>Bill No:</strong> <span id="billNo"></span></p>
+            <p><strong>Date:</strong> <span id="date"></span></p>
+            <p><strong>Mobile No:</strong> <span id="showMobile"></span></p>
+        </div>
+    </div>
+<hr>
+   <table class="invoice-table">
+<tr>
+    <th>S.No</th>
+    <th>PARTICULARS</th>
+    <th>QTY.</th>
+    <th>RATE</th>
+    <th>AMOUNT</th>
+</tr>
+
+<tbody id="itemsBody"></tbody>
+
+<tr>
+    <td colspan="3" class="words-cell">
+        <strong>Rs. (In Words):</strong>
+        <span id="amountWords"></span>
+    </td>
+
+    <td class="gtotal-label">
+        <strong>G. TOTAL</strong>
+    </td>
+
+    <td id="grandTotal"></td>
+</tr>
+</table>
+
+<!-- Footer Section -->
+<div class="footer-section">
+    
+    <div class="terms">
+        1. Goods sold cannot be taken back.<br>
+        2. E. & O. E<br>
+        3. RO Pump is Not included in The AMC
+    </div>
+
+    <div class="signature">
+        <strong>For : Pure Flow RO Enterprises</strong>
+        <br><br>
+        <img src="/Sign image.png" alt="Signature" class="sign-img"><br>
+        Authorised Signature
+    </div>
+
+</div>
+
+    <button id="downloadBtn" onclick="downloadPDF()">Download PDF</button>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

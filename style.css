@@ -1,0 +1,226 @@
+/* ================================
+   GLOBAL STYLES
+================================ */
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f2f2;
+    margin:0;
+    padding:0;
+}
+
+/* ================================
+   FORM SECTION
+================================ */
+
+.form-box{
+    width:350px;
+    margin:40px auto;
+}
+
+form input{
+    display:block;
+    width:100%;
+    padding:8px;
+    margin:8px 0;
+}
+
+button{
+    padding:8px 15px;
+    cursor:pointer;
+}
+
+
+/* ================================
+   INVOICE CONTAINER
+================================ */
+
+#invoice{
+    width:700px;
+    margin:40px auto;
+    padding:20px;
+    border:2px solid #000;
+    background:#fff;
+    display:none;
+    box-sizing:border-box;
+}
+
+
+/* ================================
+   HEADER SECTION
+================================ */
+
+.invoice-header{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.invoice-header h1{
+ padding-left: 180px;
+    font-size:24px;
+    text-decoration:underline;   /* underline only title */
+}
+
+.invoice-header .sub{
+    font-weight:bold;
+    margin:5px 0;
+    text-decoration:underline; 
+}
+
+.invoice-header .address{
+    font-size:12px;
+    text-decoration:underline; 
+}
+
+/* Header Top Layout */
+.header-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    text-align: center;
+}
+
+/* Company Mobile Right Side */
+.company-mobile{
+    font-size:14px;
+    font-weight:bold;
+}
+/* ================================
+   CUSTOMER DETAILS SECTION
+================================ */
+
+.top-details{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+    font-size:13px;
+}
+
+.top-details p{
+    margin:4px 0;
+}
+
+
+/* ================================
+   MAIN INVOICE TABLE
+================================ */
+
+.invoice-table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+.invoice-table th{
+    border:1px solid #000;
+    padding:8px;
+    text-align:center;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.invoice-table td{
+    border:1px solid #000;
+    padding:8px;
+    text-align:center;
+    font-size:13px;
+}
+
+/* Rs in Words row left alignment */
+.words-cell{
+    justify-items: start;
+    /* vertical-align:top;
+    padding-left:2px; */
+}
+
+/* G TOTAL label right aligned */
+.gtotal-label{
+    text-align:right;
+    font-weight:bold;
+}
+
+
+/* ================================
+   FOOTER SECTION
+================================ */
+
+.sign-img{
+    width:120px;
+  
+   
+    background:transparent;
+    object-fit:contain;
+}
+
+
+.footer-section{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+    border:1px solid #000;      
+    padding:15px;
+}
+
+.footer-section .terms{
+    width:60%;
+    font-size:12px;
+    line-height:1.5;
+}
+
+.footer-section .signature{
+    width:40%;
+    text-align:center;
+    font-size:12px;
+}
+/* ================================
+   MOBILE VIEW (Below 600px)
+================================ */
+
+@media (max-width: 600px){
+
+    body{
+        padding:10px;
+        background:#fff;
+    }
+
+    #invoice{
+        width:100%;
+        margin:0;
+        padding:15px;
+        border:1px solid #000;
+    }
+
+    .form-box{
+        width:100%;
+        margin:20px 0;
+    }
+
+    .top-details{
+        flex-direction:column;
+        font-size:13px;
+    }
+
+    .top-details .right{
+        margin-top:10px;
+    }
+
+    .invoice-table th,
+    .invoice-table td{
+        font-size:12px;
+        padding:6px;
+    }
+
+    .footer-section{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .footer-section .signature{
+        text-align:left;
+    }
+
+    button{
+        width:100%;
+        margin-top:15px;
+    }
+}
